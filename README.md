@@ -121,6 +121,14 @@ byte of SEGA's game on your disc comes from the ROM files you already have:
 - the music and effects are recorded by MAME, on your PC, from your sound ROMs;
 - the title card, menu backdrop and save icon are drawn by running your ROMs.
 
+## Also from us: Resident Evil on the Dreamcast
+
+If you like this one, have a look at **Resident Evil: Dreamcast Edition**, the 1996 game on a real
+Dreamcast. It works the same way as this kit: nothing of the game is in the download, and you make the
+disc from your own copy.
+
+**[github.com/BrianBGamblin/resident-evil-dreamcast-edition](https://github.com/BrianBGamblin/resident-evil-dreamcast-edition)**
+
 ## Credits
 
 - **Port, recompiler, renderer, builder:** Gamblin Games.
