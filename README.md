@@ -79,6 +79,9 @@ switches between 240P and 480I.
   show 240p. Its picture is steady, but for now it drops frames once more than a few enemies are
   on screen. If your TV shows 240p, use 240P.
 - The very busiest fights (a dozen enemies) dip below full speed in 240P too.
+- **Made for a real Dreamcast.** In an emulator, keep the internal resolution at native (1x).
+  Drawn at a higher resolution, thin lines appear between the background tiles; they are not
+  there on the console.
 - FULL VIEW shows 16 more lines than the arcade screen had. Where the game has no picture for
   them, the ground is carried on and full-screen pictures are stretched slightly.
 - Windows may warn that the kit's programs are from an unknown publisher (they are not signed),
