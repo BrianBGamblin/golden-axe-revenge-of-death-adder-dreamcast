@@ -98,10 +98,15 @@ Honestly:
 - PAL consoles (50 Hz): supported in the code, not tested on hardware.
 - This is a **beta**. If something is wrong on your console, the safe reset above will get you a picture back.
 
-## Found a problem?
+## Played it on a real Dreamcast? Tell us
 
-Open an issue on the project page with: your console (region, cable, TV), what you did, and
-what you saw. A photo of the screen helps a great deal.
+This port is made for the real console, and reports from real consoles are what improve it.
+If you have burned the disc and played it, please open an issue on the project page and say
+how it went, good or bad. The setups listed above as not yet confirmed (VGA and HDMI boxes,
+WIDE, 16:9, PAL consoles) are the ones we most want to hear about.
+
+Found a problem? Include your console (region, cable, TV), what you did, and what you saw. A
+photo of the screen helps a great deal. Problems on a real console come first.
 
 ## Why a builder and not a disc image
 
