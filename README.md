@@ -91,7 +91,8 @@ switches between 240P and 480I.
 
 Honestly:
 
-- Played on a real NTSC Dreamcast on a CRT at 240p: plays well, sharp text, music and effects in place.
+- All hardware testing was done on one setup: a real NTSC Dreamcast on a Sony PVM-20M4U through
+  component cables, at 240p. There it plays well, with sharp text and the music and effects in place.
 - 480p through VGA / HDMI boxes, WIDE and 16:9: built and checked in an emulator; **not yet confirmed on real hardware.**
 - 480I on a real console: steady picture, but it drops frames with more than a few enemies on screen. A work in progress; 240P does not.
 - The busiest fights (a dozen enemies on screen) drop below full speed on a real console.
@@ -101,6 +102,8 @@ Honestly:
 ## Played it on a real Dreamcast? Tell us
 
 This port is made for the real console, and reports from real consoles are what improve it.
+Our own testing was all on a single console and monitor (a Dreamcast on a Sony PVM-20M4U through
+component cables), so your console, cable and screen are very likely a combination we have never seen.
 If you have burned the disc and played it, please open an issue on the project page and say
 how it went, good or bad. The setups listed above as not yet confirmed (VGA and HDMI boxes,
 WIDE, 16:9, PAL consoles) are the ones we most want to hear about.
