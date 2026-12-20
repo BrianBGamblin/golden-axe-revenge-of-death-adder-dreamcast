@@ -121,13 +121,16 @@ byte of SEGA's game on your disc comes from the ROM files you already have:
 - the music and effects are recorded by MAME, on your PC, from your sound ROMs;
 - the title card, menu backdrop and save icon are drawn by running your ROMs.
 
-## Also from us: Resident Evil on the Dreamcast
+## Also from us: more games for the Dreamcast
 
-If you like this one, have a look at **Resident Evil: Dreamcast Edition**, the 1996 game on a real
-Dreamcast. It works the same way as this kit: nothing of the game is in the download, and you make the
-disc from your own copy.
+If you like this one, have a look at our other Dreamcast ports. They work the same way as this kit:
+nothing of the game is in the download, and you make the disc from your own copy.
 
-**[github.com/BrianBGamblin/resident-evil-dreamcast-edition](https://github.com/BrianBGamblin/resident-evil-dreamcast-edition)**
+- **Resident Evil: Dreamcast Edition**, the 1996 game on a real Dreamcast.
+  **[github.com/BrianBGamblin/resident-evil-dreamcast-edition](https://github.com/BrianBGamblin/resident-evil-dreamcast-edition)**
+- **DevilutionX Dreamcast Ultimate**, Diablo and Hellfire with 3-player local co-op and Broadband
+  Adapter play.
+  **[github.com/BrianBGamblin/devilutionx-dreamcast-ultimate](https://github.com/BrianBGamblin/devilutionx-dreamcast-ultimate)**
 
 ## Credits
 
