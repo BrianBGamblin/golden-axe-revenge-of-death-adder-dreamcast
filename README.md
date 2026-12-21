@@ -132,6 +132,10 @@ nothing of the game is in the download, and you make the disc from your own copy
   Adapter play.
   **[github.com/BrianBGamblin/devilutionx-dreamcast-ultimate](https://github.com/BrianBGamblin/devilutionx-dreamcast-ultimate)**
 
+**Also from Gamblin Games:** our own original work, *My Mysterious Creature*, a desktop companion: a
+curious little creature that comes to live on your desktop.
+**[My Mysterious Creature on Steam](https://store.steampowered.com/app/4937300/)**
+
 ## Credits
 
 - **Port, recompiler, renderer, builder:** Gamblin Games.
