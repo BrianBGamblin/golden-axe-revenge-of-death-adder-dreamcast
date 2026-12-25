@@ -126,8 +126,8 @@ byte of SEGA's game on your disc comes from the ROM files you already have:
 If you like this one, have a look at our other Dreamcast ports. They work the same way as this kit:
 nothing of the game is in the download, and you make the disc from your own copy.
 
-- **Resident Evil: Dreamcast Edition**, the 1996 game on a real Dreamcast.
-  **[github.com/BrianBGamblin/resident-evil-dreamcast-edition](https://github.com/BrianBGamblin/resident-evil-dreamcast-edition)**
+- **Resident Evil 1: Ultimate Dreamcast Edition**, the 1996 game on a real Dreamcast.
+  **[github.com/BrianBGamblin/resident-evil-1-ultimate-dreamcast-edition](https://github.com/BrianBGamblin/resident-evil-1-ultimate-dreamcast-edition)**
 - **DevilutionX Dreamcast Ultimate**, Diablo and Hellfire with 3-player local co-op and Broadband
   Adapter play.
   **[github.com/BrianBGamblin/devilutionx-dreamcast-ultimate](https://github.com/BrianBGamblin/devilutionx-dreamcast-ultimate)**
